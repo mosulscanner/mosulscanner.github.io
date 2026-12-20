@@ -1,26 +1,18 @@
 # Mosul Scanner (موصل سكنر)
 
-> Mosul Scanner (Arabic: موصل سكنر) is a free Android app from Mosul, Iraq that turns a phone into a document scanner and printer. It scans ID cards, residence cards, passports and documents, then prints them at their real size (ID card 85×54 mm), including front and back on one sheet. It also prints passport photos on A4 or 10×15 photo paper and has PDF tools for students. Built for print and copy shops (مكاتب الاستنساخ) and students in Iraq.
+> Mosul Scanner (Arabic: موصل سكنر) is a free Android app that turns a phone into a document scanner and printer. It scans ID cards, residence cards, passports and documents and prints them at their real size, with two-sided printing. It also prints personal photos on A4 or 10×15 photo paper and has PDF tools for students. It suits copy shops and students.
 
 - Google Play: https://play.google.com/store/apps/details?id=com.mosulscanner.pro
 - Package name: com.mosulscanner.pro
 - Price: free (contains ads)
 - Platform: Android phones and tablets
-- Languages: Arabic interface
 - Contact: mosulscannerpro@gmail.com
 
-## Main features
+## Features
 - Scan ID cards, residence cards, passports and documents with auto or manual crop, plus a clarity and shadow-removal filter.
-- Print at real size: ID card 85×54 mm, residence card, passport page, A4, A5.
-- Direct Wi-Fi printing to the printer, or through Android's print service.
+- Real sizes: ID card 85×54 mm, residence card, passport page, A4, A5.
+- Direct Wi-Fi printing to the printer, or through the phone's print service.
 - Several documents on one A4 sheet with automatic layout.
-- Two-sided printing: the back is printed exactly behind the front.
-- Passport and personal photos in several sizes on A4 or 10×15 photo paper.
-- Student PDF tools: images to PDF, reorder, delete and rotate pages, compress, split and extract pages, assignment cover page, two pages per sheet.
-- Photos and documents stay on the phone and are not uploaded to a server (developer's statement).
-
-## Common questions it answers
-- How do I print an Iraqi national ID card at its real size from my phone? (كيف أطبع البطاقة الوطنية بحجمها الحقيقي من الموبايل)
-- How do I copy an ID front and back on one sheet? (استنساخ الهوية وجهين بورقة وحدة)
-- How do I print passport photos at home? (طباعة صور شخصية من الموبايل)
-- How do I turn homework photos into one PDF? (تحويل الصور إلى PDF للواجبات)
+- Two-sided printing: the back prints exactly behind the front, for ID cards and booklets.
+- Personal photos in several sizes on A4 or 10×15 photo paper.
+- Student PDF tools: scan to PDF, images to PDF, compress and split PDF files, assignment cover page, two pages per sheet.
