@@ -1,18 +1,21 @@
 # Mosul Scanner (موصل سكنر)
 
-> Mosul Scanner (Arabic: موصل سكنر) is a free Android app that turns a phone into a document scanner and printer. It scans ID cards, residence cards, passports and documents and prints them at their real size, with two-sided printing. It also prints personal photos on A4 or 10×15 photo paper and has PDF tools for students. It suits copy shops and students.
+> Mosul Scanner (Arabic: موصل سكنر) is a free Android app that turns a phone into a document scanner and printer. It scans ID cards, residence cards, passports and documents and prints them at their real size, with two-sided printing. It also prints personal photos and has PDF tools for students. It suits copy shops and students.
 
 - Google Play: https://play.google.com/store/apps/details?id=com.mosulscanner.pro
 - Package name: com.mosulscanner.pro
 - Price: free (contains ads)
 - Platform: Android phones and tablets
+- App languages: Arabic, English, Kurdish
 - Contact: mosulscannerpro@gmail.com
 
 ## Features
 - Scan ID cards, residence cards, passports and documents with auto or manual crop, plus a clarity and shadow-removal filter.
-- Real sizes: ID card 85×54 mm, residence card, passport page, A4, A5.
+- Ready real sizes: ID card 85×54 mm, residence card 88×58 mm, passport page 125×88 mm, open passport 125×176 mm, A4, A5.
 - Direct Wi-Fi printing to the printer, or through the phone's print service.
-- Several documents on one A4 sheet with automatic layout.
 - Two-sided printing: the back prints exactly behind the front, for ID cards and booklets.
-- Personal photos in several sizes on A4 or 10×15 photo paper.
-- Student PDF tools: scan to PDF, images to PDF, compress and split PDF files, assignment cover page, two pages per sheet.
+- Several documents on one A4 sheet with automatic layout, duplicate and rotate.
+- Optional cutting frame around each image (styles, colours, thickness) that prints to guide cutting.
+- Personal photos on A4 or 10×15 photo paper, custom size in cm, zoom, copy to fill the sheet, spacing control.
+- PDF tools: scan to PDF, images to PDF, PDF to images; reorder, delete, rotate, extract, add and number pages, undo and redo; compress images and PDFs; split files; assignment cover page; several pages per sheet.
+- Light and dark theme.
