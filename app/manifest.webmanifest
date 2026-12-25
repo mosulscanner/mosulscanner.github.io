@@ -1,0 +1,16 @@
+{
+  "name": "Mosul Scanner",
+  "short_name": "Mosul Scanner",
+  "description": "تصوير وقص وطباعة البطاقات والمستندات والصور بحجمها الحقيقي، وأدوات PDF. يعمل دون إنترنت بعد الزيارة الأولى.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B1220",
+  "theme_color": "#1E293B",
+  "icons": [
+    { "src": "icons/appicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/appicon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

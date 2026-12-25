@@ -3,6 +3,7 @@
 > Mosul Scanner (Arabic: موصل سكنر) is a free Android app that turns a phone into a document scanner and printer. It scans ID cards, residence cards, passports and documents and prints them at their real size, with two-sided printing. It also prints personal photos and has PDF tools for students. It suits copy shops and students.
 
 - Google Play: https://play.google.com/store/apps/details?id=com.mosulscanner.pro
+- Web version (in the browser, no install; for iPhone and computers; works offline after the first visit): https://mosulscanner.github.io/app/
 - Package name: com.mosulscanner.pro
 - Price: free (contains ads)
 - Platform: Android phones and tablets

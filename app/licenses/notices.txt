@@ -1,0 +1,43 @@
+Mosul Scanner (web and Windows versions) — third-party notices
+
+This list covers only what the web version ships. Everything runs inside the browser: photos and files never leave the device.
+
+DocAligner model (document/card corner detection, used by auto-crop)
+- Model: docaligner-1.1.1-fastvit-sa24 (file fastvit_sa24_h_e_bifpn_256_fp32.onnx, 83.08 MB, SHA-256
+  7f9f5a8935b2eb22b3ee0245d34996063f54562df390d34714af2d76928695bc), version 1.1.1.
+- MODIFIED by Mosul Scanner (December 2026): to halve the download, the site serves docaligner_fastvit_sa24_fp16w.onnx
+  (41.72 MB, SHA-256 3ff74e61e8272016d8aeafbdfe088e40d42381a27cb15925b795060c0341bf3c, checked after every download),
+  in which the weights are stored as float16 and turned back into float32 when the model loads (Cast nodes); the
+  network and its calculations are otherwise unchanged. Conversion script: tools/model/to_fp16_weights.py.
+- DocsaidLab. Licensed under the Apache License, Version 2.0 (see "Apache License 2.0").
+- Original download: https://docsaid.org/downloads/docaligner/7f9f5a8935b2eb22/fastvit_sa24_h_e_bifpn_256_fp32.onnx
+  (download page: https://docsaid.org/en/models/docaligner)
+- Source code and pre/post-processing reference: https://github.com/DocsaidLab/DocAligner (Apache-2.0). The image
+  pre/post-processing of this site is a TypeScript port of the app's C# port of its heatmap_reg/infer.py.
+- The publisher's official notice is reproduced in "DocAligner model - official NOTICE".
+
+ONNX Runtime Web 1.31.1 (onnxruntime-web)
+- Copyright (c) Microsoft Corporation. Licensed under the MIT License (see "MIT License").
+- Runs the DocAligner model in the browser (WebAssembly).
+
+Arabic watermark lettering: Noto Naskh Arabic - SIL Open Font License 1.1
+- Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic). Only the outline of the words used in
+  the watermark is embedded as vector shapes; no font file is bundled (see "SIL Open Font License 1.1").
+
+pdf-lib 1.17.1 (student mode: merge, split, rotate, reorder, page numbers, pages per sheet, images to PDF)
+- Copyright (c) 2019 Andrew Dillon. Licensed under the MIT License (see "MIT License").
+- With its parts: @pdf-lib/standard-fonts 1.0.0 and @pdf-lib/upng 1.0.1 (MIT), pako 1.0.11 (MIT; zlib port,
+  Copyright (C) 2014-2017 Vitaly Puzrin and Andrei Tuputcyn), tslib 1.14.1 (0BSD, Copyright (c) Microsoft Corporation).
+
+PDF.js 6.5.438 (pdfjs-dist; student mode: showing, printing and converting PDF pages)
+- Copyright Mozilla Foundation and contributors. Licensed under the Apache License, Version 2.0 (see "Apache License 2.0").
+- Ships its character maps (cmaps), standard font data and image decoders: OpenJPEG (BSD 2-clause), JBIG2 from PDFium
+  (BSD 3-clause), qcms (MIT). Their notices are in "PDF.js image decoders - notices".
+
+Open Sans 1.10
+- Copyright 2010-2011 Google Corporation. Licensed under the Apache License, Version 2.0 (see "Apache License 2.0").
+
+Font Awesome Free 6.5.2 (Solid font)
+- Copyright (c) 2024 Fonticons, Inc. (https://fontawesome.com)
+- Fonts: SIL Open Font License 1.1, Reserved Font Name "Font Awesome" (see "SIL Open Font License 1.1").
+- Icons: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Code: MIT License (see "MIT License").

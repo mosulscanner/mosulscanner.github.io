@@ -4,6 +4,7 @@
 
 - **التحميل من Google Play:** https://play.google.com/store/apps/details?id=com.mosulscanner.pro
 - **الموقع:** https://mosulscanner.github.io/
+- **نسخة الويب (بالمتصفح، للآيفون والحاسبة، تشتغل بدون إنترنت بعد أول فتح):** https://mosulscanner.github.io/app/
 
 ## شنو يسوي التطبيق
 
