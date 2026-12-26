@@ -20,3 +20,13 @@
 - Personal photos on A4 or 10×15 photo paper, custom size in cm, zoom, copy to fill the sheet, spacing control.
 - PDF tools: scan to PDF, images to PDF, PDF to images; reorder, delete, rotate, extract, add and number pages, undo and redo; compress images and PDFs; split files; assignment cover page; several pages per sheet.
 - Light and dark theme.
+
+## Feature pages (Arabic)
+- https://mosulscanner.github.io/features/
+- https://mosulscanner.github.io/features/print-id-real-size/
+- https://mosulscanner.github.io/features/two-sided-printing/
+- https://mosulscanner.github.io/features/personal-photos/
+- https://mosulscanner.github.io/features/multiple-documents-a4/
+- https://mosulscanner.github.io/features/images-to-pdf/
+- https://mosulscanner.github.io/features/pdf-tools/
+- https://mosulscanner.github.io/features/student-booklets/
